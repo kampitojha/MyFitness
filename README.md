@@ -13,7 +13,7 @@ A calorie and nutrition tracker for Android, iOS and the web, with Indian food b
 - Progress charts, streaks and achievements
 - Light and dark themes
 
-Your data is stored on the device.
+Everything you log is stored on the device. If you set up Firebase sign-in, account details go to Firebase.
 
 ## What is still a demo
 
