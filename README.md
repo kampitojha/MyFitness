@@ -1,56 +1,41 @@
-# Welcome to your Expo app 👋
+# MyFitness
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A calorie and nutrition tracker for Android, iOS and the web, with Indian food built in. Inside the app it is called NutraScan.
 
-## Get started
+![Home screen with the day's calories, and the food search](docs/screenshot.png)
 
-1. Install dependencies
+## What it does
 
-   ```bash
-   npm install
-   ```
+- Log meals from a built-in food list (roti, dal, dosa, paneer, chicken curry and more), with calories, protein, carbs and fat
+- Daily goals worked out from your age, height, weight, activity level and target
+- Water, weight, sleep, supplements and workouts
+- Step count from the phone's sensor
+- Progress charts, streaks and achievements
+- Light and dark themes
 
-2. Start the app
+Everything you log is stored on the device. If you set up Firebase sign-in, account details go to Firebase.
 
-   ```bash
-   npx expo start
-   ```
+## What is still a demo
 
-In the output, you'll find options to open the app in a
+- **Food scan:** the camera and review screens work, but no vision model is connected. The scan returns one of a few sample meals.
+- **AI coach:** replies come from fixed rules that use your remaining calories and protein, not from an AI model.
+- **PDF report:** the weekly report shows sample numbers.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Run it
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+You need a recent Node.js LTS version.
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+git clone https://github.com/kampitojha/MyFitness.git
+cd MyFitness
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Press `w` to open it in the browser, or scan the QR code with Expo Go on your phone.
 
-### Other setup steps
+Sign-in works offline by default, with accounts saved on the device. To use Firebase instead, add the `EXPO_PUBLIC_FIREBASE_*` values listed in `src/config/firebase.ts` to a `.env` file.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Built with
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Expo SDK 57 (React Native), TypeScript, Expo Router, NativeWind, Zustand, TanStack Query and Reanimated.
